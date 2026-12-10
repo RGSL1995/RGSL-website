@@ -176,7 +176,7 @@ export function HomePageContent() {
               Tailored Lending Solutions
             </p>
             <h3 className="text-2xl sm:text-3xl font-bold text-[#0f172a]">
-              RGSL Products &amp; Services
+              RGSPL Products &amp; Services
             </h3>
             <div className="mx-auto h-1 w-14 rounded-full bg-[#d4a843]" />
           </div>
@@ -446,6 +446,80 @@ export function HomePageContent() {
                 Specializing in long-term investments, special situations, and
                 advanced arbitrage strategies.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Corporate & Regulatory Information */}
+      <section className="bg-slate-50 border-t border-slate-200">
+        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+          <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-10 shadow-sm space-y-6">
+            <div className="space-y-2 border-b border-slate-200 pb-5">
+              <p className="text-xs font-bold uppercase tracking-widest text-[#b8860b]">
+                Corporate &amp; Regulatory Information
+              </p>
+              <h2 className="text-xl sm:text-2xl font-bold text-[#0f172a]">
+                RAJASTHAN GLOBAL SECURITIES PRIVATE LIMITED
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 text-sm text-slate-700 leading-relaxed">
+              <div className="space-y-4">
+                <div>
+                  <p className="font-semibold text-[#0f172a]">
+                    Registered Office
+                  </p>
+                  <p>
+                    208 &amp; 210, Jain Bhawan, 18/12, W.E.A., Karol Bagh, New
+                    Delhi – 110005, India.
+                  </p>
+                </div>
+                <div>
+                  <p className="font-semibold text-[#0f172a]">
+                    Corporate Office
+                  </p>
+                  <p>
+                    Unit No. 27-01 &amp; 27-02, Silver Tower, Wave One, Sector
+                    18, Noida – 201301, Uttar Pradesh, India.
+                  </p>
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                <p>
+                  <span className="font-semibold text-[#0f172a]">
+                    Corporate Identity Number (CIN):
+                  </span>{" "}
+                  U64990DL1995PTC072778
+                </p>
+                <p>
+                  <span className="font-semibold text-[#0f172a]">
+                    Telephone:
+                  </span>{" "}
+                  <a
+                    href="tel:+919810278244"
+                    className="text-[#0f172a] underline hover:text-[#b8860b]"
+                  >
+                    +91 9810 27 8244
+                  </a>
+                </p>
+                <p>
+                  <span className="font-semibold text-[#0f172a]">Email:</span>{" "}
+                  <a
+                    href="mailto:admin@rgslgroup.com"
+                    className="text-[#0f172a] underline hover:text-[#b8860b]"
+                  >
+                    admin@rgslgroup.com
+                  </a>
+                </p>
+                <p>
+                  <span className="font-semibold text-[#0f172a]">
+                    Contact Person for Queries and Grievances:
+                  </span>{" "}
+                  Mr. Sanjay Kumar
+                </p>
+              </div>
             </div>
           </div>
         </div>

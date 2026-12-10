@@ -84,8 +84,8 @@ export default function ContactWithUsPage() {
               Corporate Office
             </h3>
             <p className="text-[15.5px] text-[#1c1c1c]/85">
-              2701, Silver Tower, Wave One, Block-L, Sector 18, Noida- 201301,
-              India
+              Unit No. 27-01 &amp; 27-02, Silver Tower, Wave One, Sector 18,
+              Noida – 201301, Uttar Pradesh, India.
             </p>
           </div>
           <div className="space-y-3">

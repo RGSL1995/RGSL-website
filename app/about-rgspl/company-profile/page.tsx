@@ -35,7 +35,7 @@ const PROFILE_SECTIONS = [
   {
     title: "Strategic Capital Allocation",
     paragraphs: [
-      "The company plans to strategically allocate capital between its Equity and Credit divisions to maximize returns. This includes re-deploying 25%C of net worth into the lending division and 100% of collections from existing loans and credit substitutes. Thereby, the Company has a medium-term goal to achieve a balanced portfolio mix of 70% equity and 30% credit business.",
+      "The company plans to strategically allocate capital between its Equity and Credit divisions to maximize returns. This includes re-deploying 25% of net worth into the lending division and 100% of collections from existing loans and credit substitutes. Thereby, the Company has a medium-term goal to achieve a balanced portfolio mix of 70% equity and 30% credit business.",
     ],
   },
   {
@@ -91,7 +91,7 @@ export default function CompanyProfilePage() {
           <p>
             Rajasthan Global Securities Private Limited is a registered NBFC
             (Non-Banking Financial Company) established in 1995 and acquired by
-            Mr.Lalit Dua and his family. The Company is headquartered in Delhi.
+            Mr. Lalit Dua and his family. The Company is headquartered in Delhi.
           </p>
           <p>
             The company has traditionally focused on investment activities,
