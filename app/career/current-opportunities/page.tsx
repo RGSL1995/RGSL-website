@@ -5,97 +5,36 @@ export const metadata: Metadata = {
   title: "Current Opportunities",
 };
 
-const OPENINGS = [
-  {
-    title: "Relationship Manager – Lending Services",
-    location: "Multiple Locations",
-    experience: "2-5 years",
-    description:
-      "As a Relationship Manager, you will be responsible for managing client relationships, identifying new lending opportunities, and ensuring seamless loan processes. Your role will include client acquisition, portfolio management, and delivering exceptional customer service.",
-    skills: "Client Relationship, Sales, Communication, Credit Analysis.",
-    education: "Graduate/Postgraduate in Finance, Business, or related fields.",
-  },
-  {
-    title: "Credit Analyst",
-    location: "Head Office",
-    experience: "3-7 years",
-    description:
-      "Join our Credit team and play a key role in assessing loan applications, analyzing financial statements, and ensuring compliance with lending guidelines. You will collaborate with the Risk team to support sound credit decisions.",
-    skills:
-      "Financial Analysis, Risk Assessment, Attention to Detail, Decision-Making.",
-    education: "CA/MBA/PGDM in Finance or equivalent.",
-  },
-  {
-    title: "Operations Executive",
-    location: "Head Office",
-    experience: "1-3 years",
-    description:
-      "As part of the Operations team, you will oversee day-to-day loan processing, document verification, and administrative support. Your role will focus on ensuring operational efficiency and a seamless client experience.",
-    skills:
-      "Process Management, Time Management, Documentation, Problem-Solving.",
-    education:
-      "Graduate in Commerce, Business Administration, or related fields.",
-  },
-  {
-    title: "Human Resource Executive",
-    location: "Head Office",
-    experience: "2-4 years",
-    description:
-      "Play a key role in recruiting, onboarding, and supporting employees throughout their journey at RGSPL. You will also drive HR initiatives, employee engagement, and performance management programs.",
-    skills: "Recruitment, HR Operations, Communication, People Management.",
-    education: "MBA/PGDM in HR or equivalent.",
-  },
-];
-
 export default function CurrentOpportunitiesPage() {
   return (
     <div className="w-full">
       <PageHero title="Current Opportunities" />
 
       <section className="bg-white">
-        <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8 space-y-6">
           <p className="text-[15.5px] text-[#1c1c1c]/85 leading-relaxed">
             At RGSPL, we are always on the lookout for talented, driven, and
             passionate individuals who want to make a difference. If you&apos;re
             ready to challenge yourself, grow professionally, and be part of a
-            dynamic and innovative team, explore our current openings below.
+            dynamic and innovative team, we welcome your interest.
           </p>
-        </div>
-      </section>
 
-      <section className="bg-[#f9f9f9] border-y border-black/10">
-        <div className="mx-auto max-w-5xl px-4 py-6 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#0c343d]">
-            Open Positions
-          </h2>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8 space-y-6">
-          {OPENINGS.map((job) => (
-            <div
-              key={job.title}
-              className="rounded-lg border border-black/10 bg-[#f9f9f9]/50 p-6 sm:p-8 space-y-3 shadow-sm"
-            >
-              <h3 className="text-xl font-bold text-[#0c343d]">{job.title}</h3>
-              <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm font-medium text-[#0c343d]">
-                <span>Location: {job.location}</span>
-                <span>Experience: {job.experience}</span>
-              </div>
-              <p className="text-[15px] text-[#1c1c1c]/85 leading-relaxed">
-                <span className="font-semibold">Job Description :</span>{" "}
-                {job.description}
-              </p>
-              <p className="text-[15px] text-[#1c1c1c]/85">
-                <span className="font-semibold">Key Skills:</span> {job.skills}
-              </p>
-              <p className="text-[15px] text-[#1c1c1c]/85">
-                <span className="font-semibold">Education:</span>{" "}
-                {job.education}
-              </p>
-            </div>
-          ))}
+          <div className="rounded-lg border border-black/10 bg-[#f9f9f9] p-6 sm:p-8 space-y-2">
+            <p className="text-base font-semibold text-[#0f172a]">
+              No Open Positions Currently
+            </p>
+            <p className="text-[15px] text-[#1c1c1c]/80 leading-relaxed">
+              There are no active job openings at the moment. You may share your
+              resume with us at{" "}
+              <a
+                href="mailto:admin@rgslgroup.com"
+                className="font-medium text-[#0f172a] underline"
+              >
+                admin@rgslgroup.com
+              </a>{" "}
+              for future opportunities.
+            </p>
+          </div>
         </div>
       </section>
 
