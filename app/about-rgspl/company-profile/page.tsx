@@ -6,10 +6,10 @@ export const metadata: Metadata = {
 };
 
 const FINANCIAL_SNAPSHOT = [
-  { label: "Total Asset Base", value: "₹2,817.28 Cr", sub: "As of Dec 31, 2024" },
-  { label: "Net Worth", value: "₹2,527.48 Cr", sub: "Zero Net Leverage" },
-  { label: "Investment Portfolio", value: "₹1,333 Cr", sub: "Listed & Unlisted" },
-  { label: "Loan Book", value: "₹424.28 Cr", sub: "16% - 16.5% Yield" },
+  { label: "Total Asset Base", value: "₹2,658.00 Cr", sub: "FY 2026 Audited" },
+  { label: "Net Worth", value: "₹2,620.93 Cr", sub: "Zero Net Leverage" },
+  { label: "Investment Portfolio", value: "₹1,921.11 Cr", sub: "Listed & Unlisted" },
+  { label: "Loan Book", value: "₹242.90 Cr", sub: "16% - 16.5% Yield" },
 ];
 
 const PROFILE_SECTIONS = [
@@ -107,12 +107,12 @@ export default function CompanyProfilePage() {
             maintaining a focus on value creation through disciplined
             investments in both listed and unlisted entities, aiming for a
             balanced approach between equity and credit business portfolio mix
-            in a ratio of 75:25 in the future. As of December 31, 2024,
-            Rajasthan Global Securities Private Limited had a total asset base
-            of Rs. 2817.28 crore with Rs.1333 crore allocated to investments and
-            Rs. 424.28 crore representing its loan book. It boasts a robust
-            balance sheet, with a net worth of Rs.2527.48 crores as of December
-            31, 2024, and zero net leverage.
+            in a ratio of 75:25 in the future. As per FY 2026 audited
+            financials, Rajasthan Global Securities Private Limited had a total
+            asset base of Rs. 2,658.00 crore with Rs. 1,921.11 crore allocated
+            to investments and Rs. 242.90 crore representing its loan book. It
+            boasts a robust balance sheet, with a net worth of Rs. 2,620.93
+            crores as per FY 2026 audited financials, and zero net leverage.
           </p>
         </div>
       </section>

@@ -9,12 +9,12 @@ const KEY_METRICS = [
     sub: "Incorporated Sept 1995",
   },
   {
-    value: "₹2,817.28 Cr",
+    value: "₹2,658.00 Cr",
     label: "Total Asset Base",
-    sub: "As of December 31, 2024",
+    sub: "FY 2026 Audited",
   },
   {
-    value: "₹2,527.48 Cr",
+    value: "₹2,620.93 Cr",
     label: "Net Worth",
     sub: "Zero Net Leverage",
   },
